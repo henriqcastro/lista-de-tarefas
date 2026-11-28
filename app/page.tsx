@@ -1,11 +1,9 @@
+"use client"
+
 import {
   Card,
-  CardAction,
   CardContent,
-  CardDescription,
-  CardFooter,
   CardHeader,
-  CardTitle
 } from "@/components/ui/card"
 import { 
   Plus, 
@@ -21,6 +19,12 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import EditTask from "@/components/edit-task"
 import DeleteTask from '@/components/delete-task'
+import { getTasks } from './actions/get-tasks-from-db'
+
+const handleGetTasks =  async () => {
+  alert('Olá')
+}
+
 
 const Home = () => {
   return (
@@ -33,6 +37,8 @@ const Home = () => {
           <Button variant = "default" className = "cursor-pointer"><Plus/>Cadastrar</Button>
         
         </CardHeader>
+
+        <Button onClick ={handleGetTasks}>Buscar tarefas</Button>
 
         <CardContent>
             
